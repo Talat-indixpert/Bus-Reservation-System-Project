@@ -5,16 +5,20 @@ int main()
     int your_choice;
     char username[20],password[20];
     int user_menu;
+    int sing_in;
+    int sing_up;
     char passenger_name[50];
     int bus_number;
-    char source_city[50];
-    char destination_city[50];
+    int check_bus_status;
+    char source_city[5][50]={agra,bhopal,jodhpur,alighar,bihar};
+    char destination_city[5][50]={delhi,gwalior,jaipur,mumbai,ahmdabad};
     int seat_number;
     int total_seats=30;
     int available_seats=30;
     int booked_seats=0;
+    int cancel_ticket;
     int seat_cancelation;
-    int fare;
+    int fare[5][20]={500,250,300,450,550};
 
     printf("********BUS RESERVATION SYSTEM********\n");
 
@@ -68,8 +72,29 @@ int main()
     {
 
     case 1:
+
+        printf("sing_in\n");
     
-           printf("\nplease enter the bus number\n");
+    break;
+
+    case 2:
+        
+        printf("check bus status\n");
+        
+         break;
+    case 3:
+        
+          printf("cancet_ticket");
+
+    case 4:
+
+        printf("logout\n");
+        return 0;
+}
+
+int sing_in;
+{
+          printf("\nplease enter the bus number\n");
            scanf("%d" ,&bus_number);
 
     if(bus_number==201)
@@ -89,13 +114,12 @@ int main()
     }
        
     }
-    break;
+}
 
-    case 2:
+int check_bus_status;
+{
 
-        printf("check bus status\n");
-        
-if(bus_number = 201)
+         if(bus_number = 201)
         
         printf("\nbus number = %d\n" ,bus_number);
 
@@ -108,22 +132,17 @@ if(bus_number = 201)
         printf("\navailable seats = %d\n" ,available_seats);
 
         printf("\nfare= %d\n" ,fare);
+}
 
-         break;
-    case 3:
-        
-          printf("\nplease enter the bus number\n");
+int cancel_ticket;
+{
+
+           printf("\nplease enter the bus number\n");
            scanf("%d" ,&bus_number);
 
-          printf("\nplease enter the seats to cancelation\n");
+           printf("\nplease enter the seats to cancelation\n");
            scanf("%d" ,&seat_cancelation);
 
            printf("**********----------seat successfully canceled-----------**********");
+}
 
-    case 4:
-
-        printf("logout\n");
-        return 0;
-}
-}
-}
